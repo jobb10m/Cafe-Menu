@@ -19,3 +19,4 @@ Dishes we could add to the menu.
 - **Fasolia** for dinner
 - **Avocado juice** for breakfast
 - **Tiramisu** for lunch
+- **Special burger** for dinner
