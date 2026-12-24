@@ -16,3 +16,4 @@ Dishes we could add to the menu.
 - **Quanta firfir** for breakfast
 - **Macchiato** for lunch
 - **Fruit salad** for dinner
+- **Fasolia** for dinner
