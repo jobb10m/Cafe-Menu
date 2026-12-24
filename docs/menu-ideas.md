@@ -48,3 +48,4 @@ Dishes we could add to the menu.
 - **Gomen** for lunch
 - **Dabo kolo** for breakfast
 - **Spris** for lunch
+- **Club sandwich** for breakfast
