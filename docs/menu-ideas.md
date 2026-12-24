@@ -10,3 +10,4 @@ Dishes we could add to the menu.
 - **Spiced tea** for lunch
 - **Macchiato** for dinner
 - **Fasolia** for lunch
+- **Tiramisu** for dinner
