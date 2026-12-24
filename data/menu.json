@@ -12,9 +12,9 @@
     },
     {
       "id": "m2",
-      "category": "breakfast",
       "name": "Double Burger",
-      "price": 600,
+      "category": "breakfast",
+      "price": 1200,
       "description": "",
       "image": "img/menu-2.jpg",
       "available": true
