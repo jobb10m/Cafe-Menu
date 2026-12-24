@@ -37,6 +37,12 @@ function createApp(options = {}) {
   app.use('/api/auth', auth.router);
   // @@AUTH@@
   app.use('/api/menu', createMenuRouter({ store, auth }));
+  // The admin page is only sent to logged-in admins (the API enforces this too).
+  app.get('/admin.html', (req, res) => {
+    const user = auth.optionalUser(req);
+    if (!user || user.role !== 'admin') return res.redirect('/login.html?next=/admin.html');
+    res.sendFile(path.join(ROOT, 'admin.html'));
+  });
   // @@ROUTES@@
 
   // Only these folders and pages are public. Source code and data/ are never served.
