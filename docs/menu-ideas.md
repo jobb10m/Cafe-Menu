@@ -20,3 +20,4 @@ Dishes we could add to the menu.
 - **Avocado juice** for breakfast
 - **Tiramisu** for lunch
 - **Special burger** for dinner
+- **Chechebsa** for breakfast
