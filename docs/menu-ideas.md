@@ -38,3 +38,4 @@ Dishes we could add to the menu.
 - **Quanta firfir** for lunch
 - **Kategna** for lunch
 - **Fruit salad** for breakfast
+- **Club sandwich** for lunch
