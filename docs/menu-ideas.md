@@ -21,3 +21,4 @@ Dishes we could add to the menu.
 - **Tiramisu** for lunch
 - **Special burger** for dinner
 - **Chechebsa** for breakfast
+- **Dulet** for dinner
