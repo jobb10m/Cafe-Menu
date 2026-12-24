@@ -35,3 +35,4 @@ Dishes we could add to the menu.
 - **Pancakes** for breakfast
 - **Gomen** for breakfast
 - **Fish goulash** for lunch
+- **Quanta firfir** for lunch
