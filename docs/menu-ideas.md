@@ -41,3 +41,4 @@ Dishes we could add to the menu.
 - **Club sandwich** for lunch
 - **Dulet** for lunch
 - **Fasolia** for breakfast
+- **Sambusa** for dinner
