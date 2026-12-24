@@ -23,3 +23,4 @@ Dishes we could add to the menu.
 - **Chechebsa** for breakfast
 - **Dulet** for dinner
 - **Shiro tegabino** for dinner
+- **Misir wat** for lunch
