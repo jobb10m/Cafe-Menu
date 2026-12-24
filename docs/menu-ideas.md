@@ -52,3 +52,4 @@ Dishes we could add to the menu.
 - **Ice cream sundae** for breakfast
 - **Sambusa** for lunch
 - **Kitfo** for breakfast
+- **Sambusa** for breakfast
