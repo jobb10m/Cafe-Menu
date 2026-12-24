@@ -29,3 +29,4 @@ Dishes we could add to the menu.
 - **Misir wat** for breakfast
 - **Gomen** for dinner
 - **Cheesecake** for breakfast
+- **Ice cream sundae** for dinner
