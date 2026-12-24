@@ -47,3 +47,4 @@ Dishes we could add to the menu.
 - **Mango juice** for breakfast
 - **Gomen** for lunch
 - **Dabo kolo** for breakfast
+- **Spris** for lunch
