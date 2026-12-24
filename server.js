@@ -67,7 +67,7 @@ function createApp(options = {}) {
 if (require.main === module) {
   require('dotenv').config();
   const port = Number(process.env.PORT) || 3000;
-  createApp().listen(port, () => console.log(`Fun Cafe Menu is running at http://localhost:${port}`));
+  createApp().listen(port, () => console.log(`Cafe Menu is running at http://localhost:${port}`));
 }
 
 module.exports = { createApp };

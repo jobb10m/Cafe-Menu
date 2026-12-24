@@ -1,4 +1,4 @@
-# Fun Cafe Menu
+# Cafe Menu
 
 A responsive cafe menu website with breakfast, lunch and dinner tabs, customer accounts and an admin dashboard for editing the menu.
 
