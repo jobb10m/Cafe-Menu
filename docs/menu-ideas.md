@@ -43,3 +43,4 @@ Dishes we could add to the menu.
 - **Fasolia** for breakfast
 - **Sambusa** for dinner
 - **French toast** for dinner
+- **Doro wat** for dinner
