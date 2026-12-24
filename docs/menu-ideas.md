@@ -62,3 +62,4 @@ Dishes we could add to the menu.
 - **Veggie wrap** for lunch
 - **Doro wat** for lunch
 - **Dabo kolo** for lunch
+- **Chechebsa** for lunch
