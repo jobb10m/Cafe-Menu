@@ -25,3 +25,4 @@ Dishes we could add to the menu.
 - **Shiro tegabino** for dinner
 - **Misir wat** for lunch
 - **Ful medames** for dinner
+- **Macchiato** for breakfast
