@@ -7,3 +7,4 @@ Dishes we could add to the menu.
 - **Dulet** for breakfast
 - **Shiro tegabino** for lunch
 - **Grilled chicken** for dinner
+- **Spiced tea** for lunch
