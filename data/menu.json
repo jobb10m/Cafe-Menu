@@ -1,0 +1,221 @@
+{
+  "currency": "ETB",
+  "items": [
+    {
+      "id": "m1",
+      "category": "breakfast",
+      "name": "Chicken Burger",
+      "price": 700,
+      "description": "",
+      "image": "img/menu-1.jpg",
+      "available": true
+    },
+    {
+      "id": "m2",
+      "category": "breakfast",
+      "name": "Double Burger",
+      "price": 600,
+      "description": "",
+      "image": "img/menu-2.jpg",
+      "available": true
+    },
+    {
+      "id": "m3",
+      "category": "breakfast",
+      "name": "Cheese Burger",
+      "price": 650,
+      "description": "",
+      "image": "img/menu-3.jpg",
+      "available": true
+    },
+    {
+      "id": "m4",
+      "category": "breakfast",
+      "name": "Shekla",
+      "price": 800,
+      "description": "",
+      "image": "img/menu-4.jpg",
+      "available": true
+    },
+    {
+      "id": "m5",
+      "category": "breakfast",
+      "name": "Shiro",
+      "price": 400,
+      "description": "",
+      "image": "img/menu-5.jpg",
+      "available": true
+    },
+    {
+      "id": "m6",
+      "category": "breakfast",
+      "name": "Firfir",
+      "price": 250,
+      "description": "",
+      "image": "img/menu-6.jpg",
+      "available": true
+    },
+    {
+      "id": "m7",
+      "category": "breakfast",
+      "name": "Beyaynet",
+      "price": 200,
+      "description": "",
+      "image": "img/menu-7.jpg",
+      "available": true
+    },
+    {
+      "id": "m8",
+      "category": "breakfast",
+      "name": "Chicken Burger",
+      "price": 115,
+      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "image": "img/menu-8.jpg",
+      "available": true
+    },
+    {
+      "id": "m9",
+      "category": "lunch",
+      "name": "Asa lebleb",
+      "price": 500,
+      "description": "",
+      "image": "img/menu-1.jpg",
+      "available": true
+    },
+    {
+      "id": "m10",
+      "category": "lunch",
+      "name": "Chicken Burger",
+      "price": 115,
+      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "image": "img/menu-2.jpg",
+      "available": true
+    },
+    {
+      "id": "m11",
+      "category": "lunch",
+      "name": "Chicken Burger",
+      "price": 115,
+      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "image": "img/menu-3.jpg",
+      "available": true
+    },
+    {
+      "id": "m12",
+      "category": "lunch",
+      "name": "Chicken Burger",
+      "price": 115,
+      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "image": "img/menu-4.jpg",
+      "available": true
+    },
+    {
+      "id": "m13",
+      "category": "lunch",
+      "name": "Chicken Burger",
+      "price": 115,
+      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "image": "img/menu-5.jpg",
+      "available": true
+    },
+    {
+      "id": "m14",
+      "category": "lunch",
+      "name": "Chicken Burger",
+      "price": 115,
+      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "image": "img/menu-6.jpg",
+      "available": true
+    },
+    {
+      "id": "m15",
+      "category": "lunch",
+      "name": "Chicken Burger",
+      "price": 115,
+      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "image": "img/menu-7.jpg",
+      "available": true
+    },
+    {
+      "id": "m16",
+      "category": "lunch",
+      "name": "Chicken Burger",
+      "price": 115,
+      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "image": "img/menu-8.jpg",
+      "available": true
+    },
+    {
+      "id": "m17",
+      "category": "dinner",
+      "name": "Gas light",
+      "price": 600,
+      "description": "",
+      "image": "img/menu-1.jpg",
+      "available": true
+    },
+    {
+      "id": "m18",
+      "category": "dinner",
+      "name": "Chicken Burger",
+      "price": 115,
+      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "image": "img/menu-2.jpg",
+      "available": true
+    },
+    {
+      "id": "m19",
+      "category": "dinner",
+      "name": "Chicken Burger",
+      "price": 115,
+      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "image": "img/menu-3.jpg",
+      "available": true
+    },
+    {
+      "id": "m20",
+      "category": "dinner",
+      "name": "Chicken Burger",
+      "price": 115,
+      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "image": "img/menu-4.jpg",
+      "available": true
+    },
+    {
+      "id": "m21",
+      "category": "dinner",
+      "name": "Chicken Burger",
+      "price": 115,
+      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "image": "img/menu-5.jpg",
+      "available": true
+    },
+    {
+      "id": "m22",
+      "category": "dinner",
+      "name": "Chicken Burger",
+      "price": 115,
+      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "image": "img/menu-6.jpg",
+      "available": true
+    },
+    {
+      "id": "m23",
+      "category": "dinner",
+      "name": "Chicken Burger",
+      "price": 115,
+      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "image": "img/menu-7.jpg",
+      "available": true
+    },
+    {
+      "id": "m24",
+      "category": "dinner",
+      "name": "Chicken Burger",
+      "price": 115,
+      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "image": "img/menu-8.jpg",
+      "available": true
+    }
+  ]
+}
