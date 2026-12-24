@@ -26,3 +26,4 @@ Dishes we could add to the menu.
 - **Misir wat** for lunch
 - **Ful medames** for dinner
 - **Macchiato** for breakfast
+- **Misir wat** for breakfast
