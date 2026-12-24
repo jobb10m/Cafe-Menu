@@ -34,3 +34,4 @@ Dishes we could add to the menu.
 - **Veggie wrap** for dinner
 - **Pancakes** for breakfast
 - **Gomen** for breakfast
+- **Fish goulash** for lunch
