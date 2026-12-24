@@ -58,3 +58,4 @@ Dishes we could add to the menu.
 - **Genfo** for lunch
 - **Mango juice** for lunch
 - **Spris** for dinner
+- **Buna** for breakfast
