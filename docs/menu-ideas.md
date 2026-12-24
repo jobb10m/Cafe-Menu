@@ -59,3 +59,4 @@ Dishes we could add to the menu.
 - **Mango juice** for lunch
 - **Spris** for dinner
 - **Buna** for breakfast
+- **Veggie wrap** for lunch
