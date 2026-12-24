@@ -17,3 +17,4 @@ Dishes we could add to the menu.
 - **Macchiato** for lunch
 - **Fruit salad** for dinner
 - **Fasolia** for dinner
+- **Avocado juice** for breakfast
