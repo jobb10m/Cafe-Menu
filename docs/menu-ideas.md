@@ -42,3 +42,4 @@ Dishes we could add to the menu.
 - **Dulet** for lunch
 - **Fasolia** for breakfast
 - **Sambusa** for dinner
+- **French toast** for dinner
