@@ -9,3 +9,4 @@ Dishes we could add to the menu.
 - **Grilled chicken** for dinner
 - **Spiced tea** for lunch
 - **Macchiato** for dinner
+- **Fasolia** for lunch
