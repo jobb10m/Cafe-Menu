@@ -28,3 +28,4 @@ Dishes we could add to the menu.
 - **Macchiato** for breakfast
 - **Misir wat** for breakfast
 - **Gomen** for dinner
+- **Cheesecake** for breakfast
