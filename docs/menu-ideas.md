@@ -37,3 +37,4 @@ Dishes we could add to the menu.
 - **Fish goulash** for lunch
 - **Quanta firfir** for lunch
 - **Kategna** for lunch
+- **Fruit salad** for breakfast
