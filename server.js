@@ -5,6 +5,7 @@ const express = require('express');
 const cookieParser = require('cookie-parser');
 const { createStore } = require('./src/store');
 const { createMenuRouter } = require('./src/menu');
+const { createAuth } = require('./src/auth');
 // @@REQUIRES@@
 
 const ROOT = __dirname;
@@ -26,8 +27,16 @@ function createApp(options = {}) {
 
   app.get('/api/health', (_req, res) => res.json({ status: 'ok' }));
 
+  const auth = createAuth({
+    store,
+    jwtSecret: options.jwtSecret,
+    bcryptRounds: options.bcryptRounds,
+    secureCookies: process.env.NODE_ENV === 'production',
+  });
+  auth.seedAdmin(options.adminEmail || process.env.ADMIN_EMAIL, options.adminPassword || process.env.ADMIN_PASSWORD);
+  app.use('/api/auth', auth.router);
   // @@AUTH@@
-  app.use('/api/menu', createMenuRouter({ store }));
+  app.use('/api/menu', createMenuRouter({ store, auth }));
   // @@ROUTES@@
 
   // Only these folders and pages are public. Source code and data/ are never served.
