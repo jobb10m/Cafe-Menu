@@ -1,0 +1,5 @@
+# Menu ideas
+
+Dishes we could add to the menu.
+
+- **Quanta firfir** for dinner
