@@ -27,3 +27,4 @@ Dishes we could add to the menu.
 - **Ful medames** for dinner
 - **Macchiato** for breakfast
 - **Misir wat** for breakfast
+- **Gomen** for dinner
