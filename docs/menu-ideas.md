@@ -13,3 +13,4 @@ Dishes we could add to the menu.
 - **Tiramisu** for dinner
 - **Genfo** for dinner
 - **Lentil soup** for breakfast
+- **Quanta firfir** for breakfast
