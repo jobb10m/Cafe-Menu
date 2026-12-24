@@ -12,3 +12,4 @@ Dishes we could add to the menu.
 - **Fasolia** for lunch
 - **Tiramisu** for dinner
 - **Genfo** for dinner
+- **Lentil soup** for breakfast
