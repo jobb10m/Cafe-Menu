@@ -55,3 +55,4 @@ Dishes we could add to the menu.
 - **Sambusa** for breakfast
 - **Injera firfir** for breakfast
 - **Kitfo** for lunch
+- **Genfo** for lunch
