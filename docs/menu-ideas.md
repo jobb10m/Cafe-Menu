@@ -61,3 +61,4 @@ Dishes we could add to the menu.
 - **Buna** for breakfast
 - **Veggie wrap** for lunch
 - **Doro wat** for lunch
+- **Dabo kolo** for lunch
