@@ -24,3 +24,4 @@ Dishes we could add to the menu.
 - **Dulet** for dinner
 - **Shiro tegabino** for dinner
 - **Misir wat** for lunch
+- **Ful medames** for dinner
