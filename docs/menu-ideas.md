@@ -30,3 +30,4 @@ Dishes we could add to the menu.
 - **Gomen** for dinner
 - **Cheesecake** for breakfast
 - **Ice cream sundae** for dinner
+- **Special burger** for lunch
