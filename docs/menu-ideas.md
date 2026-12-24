@@ -8,3 +8,4 @@ Dishes we could add to the menu.
 - **Shiro tegabino** for lunch
 - **Grilled chicken** for dinner
 - **Spiced tea** for lunch
+- **Macchiato** for dinner
