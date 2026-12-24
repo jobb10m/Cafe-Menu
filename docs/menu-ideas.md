@@ -32,3 +32,4 @@ Dishes we could add to the menu.
 - **Ice cream sundae** for dinner
 - **Special burger** for lunch
 - **Veggie wrap** for dinner
+- **Pancakes** for breakfast
