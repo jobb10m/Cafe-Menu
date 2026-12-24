@@ -15,3 +15,4 @@ Dishes we could add to the menu.
 - **Lentil soup** for breakfast
 - **Quanta firfir** for breakfast
 - **Macchiato** for lunch
+- **Fruit salad** for dinner
