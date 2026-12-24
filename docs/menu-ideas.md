@@ -56,3 +56,4 @@ Dishes we could add to the menu.
 - **Injera firfir** for breakfast
 - **Kitfo** for lunch
 - **Genfo** for lunch
+- **Mango juice** for lunch
