@@ -31,3 +31,4 @@ Dishes we could add to the menu.
 - **Cheesecake** for breakfast
 - **Ice cream sundae** for dinner
 - **Special burger** for lunch
+- **Veggie wrap** for dinner
