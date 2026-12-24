@@ -22,3 +22,4 @@ Dishes we could add to the menu.
 - **Special burger** for dinner
 - **Chechebsa** for breakfast
 - **Dulet** for dinner
+- **Shiro tegabino** for dinner
