@@ -46,3 +46,4 @@ Dishes we could add to the menu.
 - **Doro wat** for dinner
 - **Mango juice** for breakfast
 - **Gomen** for lunch
+- **Dabo kolo** for breakfast
