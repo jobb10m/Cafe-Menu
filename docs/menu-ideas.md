@@ -6,3 +6,4 @@ Dishes we could add to the menu.
 - **Omelette** for breakfast
 - **Dulet** for breakfast
 - **Shiro tegabino** for lunch
+- **Grilled chicken** for dinner
