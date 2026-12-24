@@ -57,3 +57,4 @@ Dishes we could add to the menu.
 - **Kitfo** for lunch
 - **Genfo** for lunch
 - **Mango juice** for lunch
+- **Spris** for dinner
