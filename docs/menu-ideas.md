@@ -33,3 +33,4 @@ Dishes we could add to the menu.
 - **Special burger** for lunch
 - **Veggie wrap** for dinner
 - **Pancakes** for breakfast
+- **Gomen** for breakfast
