@@ -69,7 +69,7 @@
       "category": "breakfast",
       "name": "Chicken Burger",
       "price": 115,
-      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "description": "",
       "image": "img/menu-8.jpg",
       "available": true
     },
@@ -87,7 +87,7 @@
       "category": "lunch",
       "name": "Chicken Burger",
       "price": 115,
-      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "description": "",
       "image": "img/menu-2.jpg",
       "available": true
     },
@@ -96,7 +96,7 @@
       "category": "lunch",
       "name": "Chicken Burger",
       "price": 115,
-      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "description": "",
       "image": "img/menu-3.jpg",
       "available": true
     },
@@ -105,7 +105,7 @@
       "category": "lunch",
       "name": "Chicken Burger",
       "price": 115,
-      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "description": "",
       "image": "img/menu-4.jpg",
       "available": true
     },
@@ -114,7 +114,7 @@
       "category": "lunch",
       "name": "Chicken Burger",
       "price": 115,
-      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "description": "",
       "image": "img/menu-5.jpg",
       "available": true
     },
@@ -123,7 +123,7 @@
       "category": "lunch",
       "name": "Chicken Burger",
       "price": 115,
-      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "description": "",
       "image": "img/menu-6.jpg",
       "available": true
     },
@@ -132,7 +132,7 @@
       "category": "lunch",
       "name": "Chicken Burger",
       "price": 115,
-      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "description": "",
       "image": "img/menu-7.jpg",
       "available": true
     },
@@ -141,7 +141,7 @@
       "category": "lunch",
       "name": "Chicken Burger",
       "price": 115,
-      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "description": "",
       "image": "img/menu-8.jpg",
       "available": true
     },
@@ -159,7 +159,7 @@
       "category": "dinner",
       "name": "Chicken Burger",
       "price": 115,
-      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "description": "",
       "image": "img/menu-2.jpg",
       "available": true
     },
@@ -168,7 +168,7 @@
       "category": "dinner",
       "name": "Chicken Burger",
       "price": 115,
-      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "description": "",
       "image": "img/menu-3.jpg",
       "available": true
     },
@@ -177,7 +177,7 @@
       "category": "dinner",
       "name": "Chicken Burger",
       "price": 115,
-      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "description": "",
       "image": "img/menu-4.jpg",
       "available": true
     },
@@ -186,7 +186,7 @@
       "category": "dinner",
       "name": "Chicken Burger",
       "price": 115,
-      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "description": "",
       "image": "img/menu-5.jpg",
       "available": true
     },
@@ -195,7 +195,7 @@
       "category": "dinner",
       "name": "Chicken Burger",
       "price": 115,
-      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "description": "",
       "image": "img/menu-6.jpg",
       "available": true
     },
@@ -204,7 +204,7 @@
       "category": "dinner",
       "name": "Chicken Burger",
       "price": 115,
-      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "description": "",
       "image": "img/menu-7.jpg",
       "available": true
     },
@@ -213,8 +213,17 @@
       "category": "dinner",
       "name": "Chicken Burger",
       "price": 115,
-      "description": "Ipsum ipsum clita erat amet dolor justo diam",
+      "description": "",
       "image": "img/menu-8.jpg",
+      "available": true
+    },
+    {
+      "id": "31a1f1cf-0fa1-4678-92a3-7760155471ab",
+      "name": "shiro tektek",
+      "category": "breakfast",
+      "price": 347,
+      "description": "",
+      "image": "",
       "available": true
     }
   ]
