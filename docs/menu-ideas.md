@@ -50,3 +50,4 @@ Dishes we could add to the menu.
 - **Spris** for lunch
 - **Club sandwich** for breakfast
 - **Ice cream sundae** for breakfast
+- **Sambusa** for lunch
