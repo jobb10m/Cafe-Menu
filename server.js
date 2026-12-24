@@ -43,7 +43,7 @@ function createApp(options = {}) {
   for (const dir of ['css', 'js', 'img', 'lib']) {
     app.use('/' + dir, express.static(path.join(ROOT, dir)));
   }
-  const pages = { '/': 'index.html', '/index.html': 'index.html', '/favicon.ico': 'favicon.ico' /* @@PAGES@@ */ };
+  const pages = { '/': 'index.html', '/index.html': 'index.html', '/favicon.ico': 'favicon.ico' , '/login.html': 'login.html', '/register.html': 'register.html' /* @@PAGES@@ */ };
   for (const [route, file] of Object.entries(pages)) {
     app.get(route, (_req, res) => res.sendFile(path.join(ROOT, file)));
   }
