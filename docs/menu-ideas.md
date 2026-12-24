@@ -11,3 +11,4 @@ Dishes we could add to the menu.
 - **Macchiato** for dinner
 - **Fasolia** for lunch
 - **Tiramisu** for dinner
+- **Genfo** for dinner
