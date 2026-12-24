@@ -18,3 +18,4 @@ Dishes we could add to the menu.
 - **Fruit salad** for dinner
 - **Fasolia** for dinner
 - **Avocado juice** for breakfast
+- **Tiramisu** for lunch
