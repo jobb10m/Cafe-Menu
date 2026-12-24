@@ -14,3 +14,4 @@ Dishes we could add to the menu.
 - **Genfo** for dinner
 - **Lentil soup** for breakfast
 - **Quanta firfir** for breakfast
+- **Macchiato** for lunch
