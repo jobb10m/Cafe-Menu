@@ -49,3 +49,4 @@ Dishes we could add to the menu.
 - **Dabo kolo** for breakfast
 - **Spris** for lunch
 - **Club sandwich** for breakfast
+- **Ice cream sundae** for breakfast
