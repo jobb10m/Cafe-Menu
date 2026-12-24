@@ -45,3 +45,4 @@ Dishes we could add to the menu.
 - **French toast** for dinner
 - **Doro wat** for dinner
 - **Mango juice** for breakfast
+- **Gomen** for lunch
