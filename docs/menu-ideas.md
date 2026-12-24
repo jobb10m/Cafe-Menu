@@ -5,3 +5,4 @@ Dishes we could add to the menu.
 - **Quanta firfir** for dinner
 - **Omelette** for breakfast
 - **Dulet** for breakfast
+- **Shiro tegabino** for lunch
