@@ -51,3 +51,4 @@ Dishes we could add to the menu.
 - **Club sandwich** for breakfast
 - **Ice cream sundae** for breakfast
 - **Sambusa** for lunch
+- **Kitfo** for breakfast
