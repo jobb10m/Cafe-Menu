@@ -70,3 +70,4 @@ Dishes we could add to the menu.
 - **Pancakes** for lunch
 - **Omelette** for dinner
 - **Tibs** for lunch
+- **Pasta arrabbiata** for breakfast
