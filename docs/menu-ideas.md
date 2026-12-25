@@ -110,3 +110,4 @@ Dishes we could add to the menu.
 - **French toast** for breakfast
 - **Injera firfir** for dinner
 - **Tiramisu** for breakfast
+- **Grilled chicken** for breakfast
