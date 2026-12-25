@@ -88,3 +88,4 @@ Dishes we could add to the menu.
 - **Atkilt wat** for breakfast
 - **Misir wat** for dinner
 - **Atkilt wat** for dinner
+- **Tibs** for dinner
