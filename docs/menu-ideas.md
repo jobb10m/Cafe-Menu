@@ -71,3 +71,4 @@ Dishes we could add to the menu.
 - **Omelette** for dinner
 - **Tibs** for lunch
 - **Pasta arrabbiata** for breakfast
+- **Cheesecake** for dinner
