@@ -79,3 +79,4 @@ Dishes we could add to the menu.
 - **Pasta arrabbiata** for lunch
 - **Shiro tegabino** for breakfast
 - **Baklava** for breakfast
+- **Chechebsa** for dinner
