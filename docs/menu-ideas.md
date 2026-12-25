@@ -87,3 +87,4 @@ Dishes we could add to the menu.
 - **Grilled chicken** for lunch
 - **Atkilt wat** for breakfast
 - **Misir wat** for dinner
+- **Atkilt wat** for dinner
