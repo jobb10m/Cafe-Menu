@@ -73,3 +73,4 @@ Dishes we could add to the menu.
 - **Pasta arrabbiata** for breakfast
 - **Cheesecake** for dinner
 - **Cheesecake** for lunch
+- **Buna** for dinner
