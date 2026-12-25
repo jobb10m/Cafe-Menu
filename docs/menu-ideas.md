@@ -85,3 +85,4 @@ Dishes we could add to the menu.
 - **Avocado juice** for lunch
 - **Lentil soup** for dinner
 - **Grilled chicken** for lunch
+- **Atkilt wat** for breakfast
