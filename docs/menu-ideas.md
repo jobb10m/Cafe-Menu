@@ -115,3 +115,4 @@ Dishes we could add to the menu.
 - **Pasta arrabbiata** for dinner
 - **Genfo** for breakfast
 - **Kategna** for dinner
+- **Kategna** for breakfast
