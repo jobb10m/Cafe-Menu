@@ -112,3 +112,4 @@ Dishes we could add to the menu.
 - **Tiramisu** for breakfast
 - **Grilled chicken** for breakfast
 - **Fish goulash** for breakfast
+- **Pasta arrabbiata** for dinner
