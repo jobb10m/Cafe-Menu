@@ -63,3 +63,4 @@ Dishes we could add to the menu.
 - **Doro wat** for lunch
 - **Dabo kolo** for lunch
 - **Chechebsa** for lunch
+- **French toast** for lunch
