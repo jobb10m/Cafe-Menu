@@ -97,3 +97,4 @@ Dishes we could add to the menu.
 - **Injera firfir** for lunch
 - **Veggie wrap** for breakfast
 - **Fish goulash** for dinner
+- **Special burger** for breakfast
