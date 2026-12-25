@@ -82,3 +82,4 @@ Dishes we could add to the menu.
 - **Chechebsa** for dinner
 - **Kitfo** for dinner
 - **Spiced tea** for dinner
+- **Avocado juice** for lunch
