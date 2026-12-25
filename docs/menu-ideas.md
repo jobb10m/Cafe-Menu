@@ -72,3 +72,4 @@ Dishes we could add to the menu.
 - **Tibs** for lunch
 - **Pasta arrabbiata** for breakfast
 - **Cheesecake** for dinner
+- **Cheesecake** for lunch
