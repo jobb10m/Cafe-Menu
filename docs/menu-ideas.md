@@ -105,3 +105,4 @@ Dishes we could add to the menu.
 - **Mango juice** for dinner
 - **Club sandwich** for dinner
 - **Buna** for lunch
+- **Doro wat** for breakfast
