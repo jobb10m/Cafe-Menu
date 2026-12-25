@@ -98,3 +98,4 @@ Dishes we could add to the menu.
 - **Veggie wrap** for breakfast
 - **Fish goulash** for dinner
 - **Special burger** for breakfast
+- **Ful medames** for breakfast
