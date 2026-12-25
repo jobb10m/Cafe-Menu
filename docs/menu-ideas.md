@@ -106,3 +106,4 @@ Dishes we could add to the menu.
 - **Club sandwich** for dinner
 - **Buna** for lunch
 - **Doro wat** for breakfast
+- **Fruit salad** for lunch
