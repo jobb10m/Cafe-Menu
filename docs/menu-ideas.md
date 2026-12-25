@@ -86,3 +86,4 @@ Dishes we could add to the menu.
 - **Lentil soup** for dinner
 - **Grilled chicken** for lunch
 - **Atkilt wat** for breakfast
+- **Misir wat** for dinner
