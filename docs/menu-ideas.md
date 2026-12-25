@@ -81,3 +81,4 @@ Dishes we could add to the menu.
 - **Baklava** for breakfast
 - **Chechebsa** for dinner
 - **Kitfo** for dinner
+- **Spiced tea** for dinner
