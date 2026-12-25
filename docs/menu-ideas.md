@@ -67,3 +67,4 @@ Dishes we could add to the menu.
 - **Atkilt wat** for lunch
 - **Ice cream sundae** for lunch
 - **Pancakes** for dinner
+- **Pancakes** for lunch
