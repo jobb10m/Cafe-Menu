@@ -76,3 +76,4 @@ Dishes we could add to the menu.
 - **Buna** for dinner
 - **Omelette** for lunch
 - **Spris** for breakfast
+- **Pasta arrabbiata** for lunch
