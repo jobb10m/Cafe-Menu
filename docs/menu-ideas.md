@@ -103,3 +103,4 @@ Dishes we could add to the menu.
 - **Tibs** for breakfast
 - **Baklava** for lunch
 - **Mango juice** for dinner
+- **Club sandwich** for dinner
