@@ -108,3 +108,4 @@ Dishes we could add to the menu.
 - **Doro wat** for breakfast
 - **Fruit salad** for lunch
 - **French toast** for breakfast
+- **Injera firfir** for dinner
