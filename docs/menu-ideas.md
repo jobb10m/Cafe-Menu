@@ -102,3 +102,4 @@ Dishes we could add to the menu.
 - **Baklava** for dinner
 - **Tibs** for breakfast
 - **Baklava** for lunch
+- **Mango juice** for dinner
