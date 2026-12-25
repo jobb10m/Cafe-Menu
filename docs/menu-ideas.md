@@ -84,3 +84,4 @@ Dishes we could add to the menu.
 - **Spiced tea** for dinner
 - **Avocado juice** for lunch
 - **Lentil soup** for dinner
+- **Grilled chicken** for lunch
