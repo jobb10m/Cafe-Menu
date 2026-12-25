@@ -111,3 +111,4 @@ Dishes we could add to the menu.
 - **Injera firfir** for dinner
 - **Tiramisu** for breakfast
 - **Grilled chicken** for breakfast
+- **Fish goulash** for breakfast
