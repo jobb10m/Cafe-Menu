@@ -96,3 +96,4 @@ Dishes we could add to the menu.
 - **Dabo kolo** for dinner
 - **Injera firfir** for lunch
 - **Veggie wrap** for breakfast
+- **Fish goulash** for dinner
