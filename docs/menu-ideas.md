@@ -80,3 +80,4 @@ Dishes we could add to the menu.
 - **Shiro tegabino** for breakfast
 - **Baklava** for breakfast
 - **Chechebsa** for dinner
+- **Kitfo** for dinner
