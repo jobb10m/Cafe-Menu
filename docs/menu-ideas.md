@@ -94,3 +94,4 @@ Dishes we could add to the menu.
 - **Ful medames** for lunch
 - **Lentil soup** for lunch
 - **Dabo kolo** for dinner
+- **Injera firfir** for lunch
