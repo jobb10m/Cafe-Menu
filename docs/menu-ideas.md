@@ -74,3 +74,4 @@ Dishes we could add to the menu.
 - **Cheesecake** for dinner
 - **Cheesecake** for lunch
 - **Buna** for dinner
+- **Omelette** for lunch
