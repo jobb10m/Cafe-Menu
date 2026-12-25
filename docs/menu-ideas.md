@@ -92,3 +92,4 @@ Dishes we could add to the menu.
 - **Spiced tea** for breakfast
 - **Avocado juice** for dinner
 - **Ful medames** for lunch
+- **Lentil soup** for lunch
