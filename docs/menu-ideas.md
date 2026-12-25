@@ -78,3 +78,4 @@ Dishes we could add to the menu.
 - **Spris** for breakfast
 - **Pasta arrabbiata** for lunch
 - **Shiro tegabino** for breakfast
+- **Baklava** for breakfast
