@@ -93,3 +93,4 @@ Dishes we could add to the menu.
 - **Avocado juice** for dinner
 - **Ful medames** for lunch
 - **Lentil soup** for lunch
+- **Dabo kolo** for dinner
