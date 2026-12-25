@@ -100,3 +100,4 @@ Dishes we could add to the menu.
 - **Special burger** for breakfast
 - **Ful medames** for breakfast
 - **Baklava** for dinner
+- **Tibs** for breakfast
