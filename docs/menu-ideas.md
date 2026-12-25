@@ -66,3 +66,4 @@ Dishes we could add to the menu.
 - **French toast** for lunch
 - **Atkilt wat** for lunch
 - **Ice cream sundae** for lunch
+- **Pancakes** for dinner
