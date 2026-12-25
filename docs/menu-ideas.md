@@ -109,3 +109,4 @@ Dishes we could add to the menu.
 - **Fruit salad** for lunch
 - **French toast** for breakfast
 - **Injera firfir** for dinner
+- **Tiramisu** for breakfast
