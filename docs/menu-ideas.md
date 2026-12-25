@@ -107,3 +107,4 @@ Dishes we could add to the menu.
 - **Buna** for lunch
 - **Doro wat** for breakfast
 - **Fruit salad** for lunch
+- **French toast** for breakfast
