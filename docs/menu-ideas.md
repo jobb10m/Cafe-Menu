@@ -114,3 +114,4 @@ Dishes we could add to the menu.
 - **Fish goulash** for breakfast
 - **Pasta arrabbiata** for dinner
 - **Genfo** for breakfast
+- **Kategna** for dinner
