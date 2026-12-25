@@ -83,3 +83,4 @@ Dishes we could add to the menu.
 - **Kitfo** for dinner
 - **Spiced tea** for dinner
 - **Avocado juice** for lunch
+- **Lentil soup** for dinner
