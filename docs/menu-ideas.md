@@ -75,3 +75,4 @@ Dishes we could add to the menu.
 - **Cheesecake** for lunch
 - **Buna** for dinner
 - **Omelette** for lunch
+- **Spris** for breakfast
