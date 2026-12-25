@@ -69,3 +69,4 @@ Dishes we could add to the menu.
 - **Pancakes** for dinner
 - **Pancakes** for lunch
 - **Omelette** for dinner
+- **Tibs** for lunch
