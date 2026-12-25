@@ -104,3 +104,4 @@ Dishes we could add to the menu.
 - **Baklava** for lunch
 - **Mango juice** for dinner
 - **Club sandwich** for dinner
+- **Buna** for lunch
