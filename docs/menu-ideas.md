@@ -168,3 +168,4 @@ Dishes we could add to the menu.
 - **Grilled chicken** (spicy) for dinner
 - **Lentil soup** (with side salad) for dinner
 - **Veggie wrap** (vegetarian) for breakfast
+- **Genfo** (spicy) for dinner
