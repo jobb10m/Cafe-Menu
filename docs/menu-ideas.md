@@ -152,3 +152,4 @@ Dishes we could add to the menu.
 - **Quanta firfir** (with side salad) for dinner
 - **Omelette** (with fresh juice) for dinner
 - **Chechebsa** (with side salad) for dinner
+- **Spris** (with side salad) for lunch
