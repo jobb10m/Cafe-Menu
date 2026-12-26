@@ -173,3 +173,4 @@ Dishes we could add to the menu.
 - **Mango juice** (kids portion) for lunch
 - **Genfo** (spicy) for lunch
 - **Cheesecake** (with side salad) for dinner
+- **Buna** (kids portion) for breakfast
