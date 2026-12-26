@@ -151,3 +151,4 @@ Dishes we could add to the menu.
 - **Doro wat** (kids portion) for breakfast
 - **Quanta firfir** (with side salad) for dinner
 - **Omelette** (with fresh juice) for dinner
+- **Chechebsa** (with side salad) for dinner
