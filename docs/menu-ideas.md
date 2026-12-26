@@ -164,3 +164,4 @@ Dishes we could add to the menu.
 - **Chechebsa** (kids portion) for dinner
 - **Spiced tea** (with fresh juice) for dinner
 - **Shiro tegabino** (vegetarian) for breakfast
+- **Injera firfir** (with side salad) for breakfast
