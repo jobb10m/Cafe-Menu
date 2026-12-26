@@ -179,3 +179,4 @@ Dishes we could add to the menu.
 - **Atkilt wat** (large portion) for dinner
 - **Dulet** (spicy) for dinner
 - **Veggie wrap** (vegetarian) for lunch
+- **Spiced tea** (weekend special) for dinner
