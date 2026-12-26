@@ -165,3 +165,4 @@ Dishes we could add to the menu.
 - **Spiced tea** (with fresh juice) for dinner
 - **Shiro tegabino** (vegetarian) for breakfast
 - **Injera firfir** (with side salad) for breakfast
+- **Grilled chicken** (spicy) for dinner
