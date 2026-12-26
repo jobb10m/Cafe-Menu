@@ -130,3 +130,4 @@ Dishes we could add to the menu.
 - **Dulet** (with side salad) for lunch
 - **Dabo kolo** (with side salad) for lunch
 - **Fish goulash** (vegetarian) for lunch
+- **Kategna** (large portion) for dinner
