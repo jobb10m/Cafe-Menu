@@ -133,3 +133,4 @@ Dishes we could add to the menu.
 - **Kategna** (large portion) for dinner
 - **Spiced tea** (vegetarian) for dinner
 - **Doro wat** (large portion) for breakfast
+- **Kitfo** (with fresh juice) for lunch
