@@ -171,3 +171,4 @@ Dishes we could add to the menu.
 - **Genfo** (spicy) for dinner
 - **Fish goulash** (with side salad) for breakfast
 - **Mango juice** (kids portion) for lunch
+- **Genfo** (spicy) for lunch
