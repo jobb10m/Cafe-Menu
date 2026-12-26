@@ -163,3 +163,4 @@ Dishes we could add to the menu.
 - **Ice cream sundae** (kids portion) for lunch
 - **Chechebsa** (kids portion) for dinner
 - **Spiced tea** (with fresh juice) for dinner
+- **Shiro tegabino** (vegetarian) for breakfast
