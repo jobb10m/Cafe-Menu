@@ -143,3 +143,4 @@ Dishes we could add to the menu.
 - **Special burger** (kids portion) for dinner
 - **Club sandwich** (spicy) for breakfast
 - **Pancakes** (vegetarian) for lunch
+- **Tibs** (kids portion) for breakfast
