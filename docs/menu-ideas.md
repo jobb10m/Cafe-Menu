@@ -139,3 +139,4 @@ Dishes we could add to the menu.
 - **Quanta firfir** (vegetarian) for breakfast
 - **Atkilt wat** (weekend special) for lunch
 - **Dulet** (kids portion) for dinner
+- **Avocado juice** (spicy) for breakfast
