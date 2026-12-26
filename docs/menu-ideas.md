@@ -126,3 +126,4 @@ Dishes we could add to the menu.
 - **Kitfo** (weekend special) for breakfast
 - **Mango juice** (with fresh juice) for lunch
 - **Lentil soup** (large portion) for dinner
+- **Cheesecake** (spicy) for lunch
