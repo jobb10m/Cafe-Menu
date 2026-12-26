@@ -129,3 +129,4 @@ Dishes we could add to the menu.
 - **Cheesecake** (spicy) for lunch
 - **Dulet** (with side salad) for lunch
 - **Dabo kolo** (with side salad) for lunch
+- **Fish goulash** (vegetarian) for lunch
