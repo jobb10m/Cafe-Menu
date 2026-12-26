@@ -144,3 +144,4 @@ Dishes we could add to the menu.
 - **Club sandwich** (spicy) for breakfast
 - **Pancakes** (vegetarian) for lunch
 - **Tibs** (kids portion) for breakfast
+- **Pasta arrabbiata** (with fresh juice) for lunch
