@@ -131,3 +131,4 @@ Dishes we could add to the menu.
 - **Dabo kolo** (with side salad) for lunch
 - **Fish goulash** (vegetarian) for lunch
 - **Kategna** (large portion) for dinner
+- **Spiced tea** (vegetarian) for dinner
