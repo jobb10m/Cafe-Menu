@@ -124,3 +124,4 @@ Dishes we could add to the menu.
 - **Atkilt wat** (kids portion) for dinner
 - **Fish goulash** (large portion) for dinner
 - **Kitfo** (weekend special) for breakfast
+- **Mango juice** (with fresh juice) for lunch
