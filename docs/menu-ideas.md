@@ -153,3 +153,4 @@ Dishes we could add to the menu.
 - **Omelette** (with fresh juice) for dinner
 - **Chechebsa** (with side salad) for dinner
 - **Spris** (with side salad) for lunch
+- **Dabo kolo** (kids portion) for breakfast
