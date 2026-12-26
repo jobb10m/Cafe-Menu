@@ -182,3 +182,4 @@ Dishes we could add to the menu.
 - **Spiced tea** (weekend special) for dinner
 - **Kitfo** (with fresh juice) for dinner
 - **Omelette** (large portion) for dinner
+- **Shiro tegabino** (vegetarian) for lunch
