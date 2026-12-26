@@ -121,3 +121,4 @@ Dishes we could add to the menu.
 - **Club sandwich** (with side salad) for breakfast
 - **Fish goulash** (spicy) for lunch
 - **Pasta arrabbiata** (large portion) for lunch
+- **Atkilt wat** (kids portion) for dinner
