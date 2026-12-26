@@ -127,3 +127,4 @@ Dishes we could add to the menu.
 - **Mango juice** (with fresh juice) for lunch
 - **Lentil soup** (large portion) for dinner
 - **Cheesecake** (spicy) for lunch
+- **Dulet** (with side salad) for lunch
