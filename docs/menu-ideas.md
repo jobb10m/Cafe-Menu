@@ -181,3 +181,4 @@ Dishes we could add to the menu.
 - **Veggie wrap** (vegetarian) for lunch
 - **Spiced tea** (weekend special) for dinner
 - **Kitfo** (with fresh juice) for dinner
+- **Omelette** (large portion) for dinner
