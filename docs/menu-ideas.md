@@ -183,3 +183,4 @@ Dishes we could add to the menu.
 - **Kitfo** (with fresh juice) for dinner
 - **Omelette** (large portion) for dinner
 - **Shiro tegabino** (vegetarian) for lunch
+- **Macchiato** (weekend special) for lunch
