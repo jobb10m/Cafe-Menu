@@ -174,3 +174,4 @@ Dishes we could add to the menu.
 - **Genfo** (spicy) for lunch
 - **Cheesecake** (with side salad) for dinner
 - **Buna** (kids portion) for breakfast
+- **Avocado juice** (spicy) for lunch
