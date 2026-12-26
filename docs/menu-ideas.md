@@ -137,3 +137,4 @@ Dishes we could add to the menu.
 - **Veggie wrap** (with fresh juice) for lunch
 - **Tiramisu** (kids portion) for dinner
 - **Quanta firfir** (vegetarian) for breakfast
+- **Atkilt wat** (weekend special) for lunch
