@@ -141,3 +141,4 @@ Dishes we could add to the menu.
 - **Dulet** (kids portion) for dinner
 - **Avocado juice** (spicy) for breakfast
 - **Special burger** (kids portion) for dinner
+- **Club sandwich** (spicy) for breakfast
