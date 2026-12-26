@@ -119,3 +119,4 @@ Dishes we could add to the menu.
 - **Genfo** (with fresh juice) for breakfast
 - **Fish goulash** (with side salad) for dinner
 - **Club sandwich** (with side salad) for breakfast
+- **Fish goulash** (spicy) for lunch
