@@ -180,3 +180,4 @@ Dishes we could add to the menu.
 - **Dulet** (spicy) for dinner
 - **Veggie wrap** (vegetarian) for lunch
 - **Spiced tea** (weekend special) for dinner
+- **Kitfo** (with fresh juice) for dinner
