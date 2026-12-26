@@ -147,3 +147,4 @@ Dishes we could add to the menu.
 - **Pasta arrabbiata** (with fresh juice) for lunch
 - **Avocado juice** (with side salad) for dinner
 - **Buna** (weekend special) for breakfast
+- **Sambusa** (vegetarian) for lunch
