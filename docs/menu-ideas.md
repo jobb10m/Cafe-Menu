@@ -177,3 +177,4 @@ Dishes we could add to the menu.
 - **Avocado juice** (spicy) for lunch
 - **Special burger** (with side salad) for lunch
 - **Atkilt wat** (large portion) for dinner
+- **Dulet** (spicy) for dinner
