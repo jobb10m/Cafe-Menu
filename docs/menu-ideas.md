@@ -145,3 +145,4 @@ Dishes we could add to the menu.
 - **Pancakes** (vegetarian) for lunch
 - **Tibs** (kids portion) for breakfast
 - **Pasta arrabbiata** (with fresh juice) for lunch
+- **Avocado juice** (with side salad) for dinner
