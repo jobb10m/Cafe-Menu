@@ -125,3 +125,4 @@ Dishes we could add to the menu.
 - **Fish goulash** (large portion) for dinner
 - **Kitfo** (weekend special) for breakfast
 - **Mango juice** (with fresh juice) for lunch
+- **Lentil soup** (large portion) for dinner
