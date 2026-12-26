@@ -118,3 +118,4 @@ Dishes we could add to the menu.
 - **Kategna** for breakfast
 - **Genfo** (with fresh juice) for breakfast
 - **Fish goulash** (with side salad) for dinner
+- **Club sandwich** (with side salad) for breakfast
