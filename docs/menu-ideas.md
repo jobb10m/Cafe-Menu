@@ -132,3 +132,4 @@ Dishes we could add to the menu.
 - **Fish goulash** (vegetarian) for lunch
 - **Kategna** (large portion) for dinner
 - **Spiced tea** (vegetarian) for dinner
+- **Doro wat** (large portion) for breakfast
