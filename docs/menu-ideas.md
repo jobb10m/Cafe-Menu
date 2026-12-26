@@ -136,3 +136,4 @@ Dishes we could add to the menu.
 - **Kitfo** (with fresh juice) for lunch
 - **Veggie wrap** (with fresh juice) for lunch
 - **Tiramisu** (kids portion) for dinner
+- **Quanta firfir** (vegetarian) for breakfast
