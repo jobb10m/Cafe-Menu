@@ -159,3 +159,4 @@ Dishes we could add to the menu.
 - **Omelette** (large portion) for breakfast
 - **Baklava** (kids portion) for dinner
 - **Ful medames** (spicy) for breakfast
+- **Shiro tegabino** (weekend special) for lunch
