@@ -135,3 +135,4 @@ Dishes we could add to the menu.
 - **Doro wat** (large portion) for breakfast
 - **Kitfo** (with fresh juice) for lunch
 - **Veggie wrap** (with fresh juice) for lunch
+- **Tiramisu** (kids portion) for dinner
