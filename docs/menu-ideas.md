@@ -155,3 +155,4 @@ Dishes we could add to the menu.
 - **Spris** (with side salad) for lunch
 - **Dabo kolo** (kids portion) for breakfast
 - **Special burger** (large portion) for lunch
+- **Fruit salad** (weekend special) for lunch
