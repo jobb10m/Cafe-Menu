@@ -161,3 +161,4 @@ Dishes we could add to the menu.
 - **Ful medames** (spicy) for breakfast
 - **Shiro tegabino** (weekend special) for lunch
 - **Ice cream sundae** (kids portion) for lunch
+- **Chechebsa** (kids portion) for dinner
