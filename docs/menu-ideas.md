@@ -116,3 +116,4 @@ Dishes we could add to the menu.
 - **Genfo** for breakfast
 - **Kategna** for dinner
 - **Kategna** for breakfast
+- **Genfo** (with fresh juice) for breakfast
