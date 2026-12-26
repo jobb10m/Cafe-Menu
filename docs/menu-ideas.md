@@ -128,3 +128,4 @@ Dishes we could add to the menu.
 - **Lentil soup** (large portion) for dinner
 - **Cheesecake** (spicy) for lunch
 - **Dulet** (with side salad) for lunch
+- **Dabo kolo** (with side salad) for lunch
