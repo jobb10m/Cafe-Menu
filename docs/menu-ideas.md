@@ -178,3 +178,4 @@ Dishes we could add to the menu.
 - **Special burger** (with side salad) for lunch
 - **Atkilt wat** (large portion) for dinner
 - **Dulet** (spicy) for dinner
+- **Veggie wrap** (vegetarian) for lunch
