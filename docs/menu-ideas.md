@@ -148,3 +148,4 @@ Dishes we could add to the menu.
 - **Avocado juice** (with side salad) for dinner
 - **Buna** (weekend special) for breakfast
 - **Sambusa** (vegetarian) for lunch
+- **Doro wat** (kids portion) for breakfast
