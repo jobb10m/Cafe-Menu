@@ -154,3 +154,4 @@ Dishes we could add to the menu.
 - **Chechebsa** (with side salad) for dinner
 - **Spris** (with side salad) for lunch
 - **Dabo kolo** (kids portion) for breakfast
+- **Special burger** (large portion) for lunch
