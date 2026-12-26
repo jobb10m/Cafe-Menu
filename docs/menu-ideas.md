@@ -175,3 +175,4 @@ Dishes we could add to the menu.
 - **Cheesecake** (with side salad) for dinner
 - **Buna** (kids portion) for breakfast
 - **Avocado juice** (spicy) for lunch
+- **Special burger** (with side salad) for lunch
