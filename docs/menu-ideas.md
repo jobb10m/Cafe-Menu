@@ -156,3 +156,4 @@ Dishes we could add to the menu.
 - **Dabo kolo** (kids portion) for breakfast
 - **Special burger** (large portion) for lunch
 - **Fruit salad** (weekend special) for lunch
+- **Omelette** (large portion) for breakfast
