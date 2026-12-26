@@ -167,3 +167,4 @@ Dishes we could add to the menu.
 - **Injera firfir** (with side salad) for breakfast
 - **Grilled chicken** (spicy) for dinner
 - **Lentil soup** (with side salad) for dinner
+- **Veggie wrap** (vegetarian) for breakfast
