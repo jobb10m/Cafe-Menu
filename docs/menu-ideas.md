@@ -170,3 +170,4 @@ Dishes we could add to the menu.
 - **Veggie wrap** (vegetarian) for breakfast
 - **Genfo** (spicy) for dinner
 - **Fish goulash** (with side salad) for breakfast
+- **Mango juice** (kids portion) for lunch
