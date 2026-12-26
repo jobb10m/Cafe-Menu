@@ -138,3 +138,4 @@ Dishes we could add to the menu.
 - **Tiramisu** (kids portion) for dinner
 - **Quanta firfir** (vegetarian) for breakfast
 - **Atkilt wat** (weekend special) for lunch
+- **Dulet** (kids portion) for dinner
