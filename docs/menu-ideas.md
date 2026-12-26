@@ -140,3 +140,4 @@ Dishes we could add to the menu.
 - **Atkilt wat** (weekend special) for lunch
 - **Dulet** (kids portion) for dinner
 - **Avocado juice** (spicy) for breakfast
+- **Special burger** (kids portion) for dinner
