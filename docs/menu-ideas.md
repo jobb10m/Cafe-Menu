@@ -166,3 +166,4 @@ Dishes we could add to the menu.
 - **Shiro tegabino** (vegetarian) for breakfast
 - **Injera firfir** (with side salad) for breakfast
 - **Grilled chicken** (spicy) for dinner
+- **Lentil soup** (with side salad) for dinner
