@@ -169,3 +169,4 @@ Dishes we could add to the menu.
 - **Lentil soup** (with side salad) for dinner
 - **Veggie wrap** (vegetarian) for breakfast
 - **Genfo** (spicy) for dinner
+- **Fish goulash** (with side salad) for breakfast
