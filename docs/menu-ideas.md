@@ -158,3 +158,4 @@ Dishes we could add to the menu.
 - **Fruit salad** (weekend special) for lunch
 - **Omelette** (large portion) for breakfast
 - **Baklava** (kids portion) for dinner
+- **Ful medames** (spicy) for breakfast
