@@ -123,3 +123,4 @@ Dishes we could add to the menu.
 - **Pasta arrabbiata** (large portion) for lunch
 - **Atkilt wat** (kids portion) for dinner
 - **Fish goulash** (large portion) for dinner
+- **Kitfo** (weekend special) for breakfast
